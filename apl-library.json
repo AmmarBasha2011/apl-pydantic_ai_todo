@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_ai_todo",
+  "package": "pydantic-ai-todo",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_ai_todo — مكتبة pydantic_ai_todo للغة APL للغة APL",
+  "description": "مكتبة pydantic_ai_todo للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_ai_todo.",
+  "entry": "pydantic_ai_todo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-ai-todo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_ai_todo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_ai_todo"
+}
